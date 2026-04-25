@@ -8,7 +8,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       -  name: Show event trigger by github actions
-         run: echo "The job was automatically triggered by a ${{ github.event_name }} event.
+         run: echo "The job was automatically triggered by a ${{ github.event_name }} event."
 
       -  name: Show runner os
          run: echo "This job is now running on a ${{ runner.os }} server hosted by Github!"
